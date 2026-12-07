@@ -5,6 +5,10 @@
 #
 # Note: if you want to stage/commit WP core files
 # you can delete this whole section/until Configuration.
+/web/wp-content/uploads/2026/06/30th-Anniversary-Video-Message-from-BCF-Alumni-Latest-One-copie.mp4
+web/wp-content/uploads/2026/06/30th-Anniversary-Video-Message-from-BCF-Alumni-Latest-One-copie.mp4
+/wp-content/uploads/2026/06/30th-Anniversary-Video-Message-from-BCF-Alumni-Latest-One-copie.mp4
+wp-content/uploads/2026/06/30th-Anniversary-Video-Message-from-BCF-Alumni-Latest-One-copie.mp4
 /wp-admin/
 /wp-content/index.php
 /wp-content/languages
