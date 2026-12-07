@@ -3,6 +3,8 @@
 This repository contains a **Hugo preview**, not yet a complete replacement
 for the old WordPress site. See [migration gaps](docs/todo.md) before deploying.
 Donations are not available in the preview.
+The [archived site](https://web.archive.org/web/20260511142733/https://fondationchamoux.com)
+shows its earlier appearance.
 
 ## Build locally
 
