@@ -1,0 +1,9 @@
+{{ if .IsTranslated }}
+<ul class="list ma0 pa0" aria-label="{{ i18n "languages" }}">
+  {{ range .Translations }}
+  <li class="dib mr3">
+    <a class="no-underline" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}">{{ .Language.Label }}</a>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

@@ -1,0 +1,25 @@
+body {
+  color: #333;
+}
+
+.ananke-nav {
+  background: #fff;
+}
+
+.ananke-nav a,
+.ananke-nav button {
+  color: #333;
+}
+
+.ananke-nav a:hover,
+.ananke-nav a:focus-visible {
+  color: #bb5a04;
+}
+
+.ananke-nav-brand img {
+  max-width: 240px;
+}
+
+.nested-links a {
+  color: #a64b00;
+}
