@@ -1,0 +1,10 @@
+<article class="reference-card">
+  {{ with .Get "image" }}
+    <img src="{{ . | urls.RelURL }}" alt="{{ $.Get "alt" | default ($.Get "title") }}" loading="lazy">
+  {{ end }}
+  <div class="reference-card-body">
+    {{ with .Get "date" }}<time>{{ . }}</time>{{ end }}
+    <h2>{{ .Get "title" }}</h2>
+    <div class="reference-card-copy">{{ .Inner | markdownify }}</div>
+  </div>
+</article>

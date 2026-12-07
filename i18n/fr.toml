@@ -1,2 +1,29 @@
 [languages]
 other = "Langues"
+
+[searchButton]
+other = "Rechercher sur le site"
+
+[searchTitle]
+other = "Rechercher sur le site"
+
+[searchLabel]
+other = "Rechercher dans les pages"
+
+[searchPlaceholder]
+other = "Saisissez un mot ou une expression"
+
+[searchClose]
+other = "Fermer"
+
+[searchResult]
+other = "résultat"
+
+[searchResults]
+other = "résultats"
+
+[searchNoResults]
+other = "Aucune page trouvée."
+
+[searchUnavailable]
+other = "La recherche est momentanément indisponible."

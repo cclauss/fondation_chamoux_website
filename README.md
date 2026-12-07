@@ -19,6 +19,10 @@ The site requires Hugo Extended 0.171.1. French is at `/` and English is at
 `/en/`; edit their content in `content/fr/` and `content/en/`.
 Run the local checks with `python -m unittest discover -s tests`.
 
+The preview includes the requested Foundation pages in both languages, shared
+navigation and footer, and a client-side search covering each language's pages.
+The sponsorship page is informational only; this site does not process payments.
+
 ## Build the container
 
 ```sh

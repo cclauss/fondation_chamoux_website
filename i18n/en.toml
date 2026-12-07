@@ -1,2 +1,29 @@
 [languages]
 other = "Languages"
+
+[searchButton]
+other = "Search this site"
+
+[searchTitle]
+other = "Search the site"
+
+[searchLabel]
+other = "Search pages"
+
+[searchPlaceholder]
+other = "Type a word or phrase"
+
+[searchClose]
+other = "Close"
+
+[searchResult]
+other = "result"
+
+[searchResults]
+other = "results"
+
+[searchNoResults]
+other = "No pages found."
+
+[searchUnavailable]
+other = "Search is temporarily unavailable."
