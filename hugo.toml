@@ -1,0 +1,46 @@
+baseURL = "https://www.fondationchamoux.com/"
+title = "Fondation Benoît Chamoux"
+theme = "ananke"
+defaultContentLanguage = "fr"
+enableRobotsTXT = true
+
+[languages.fr]
+label = "Français"
+locale = "fr"
+weight = 1
+contentDir = "content/fr"
+
+[[languages.fr.menus.main]]
+name = "Accueil"
+pageRef = "/"
+weight = 1
+
+[[languages.fr.menus.main]]
+name = "Publications"
+pageRef = "/publications"
+weight = 2
+
+[languages.en]
+label = "English"
+locale = "en"
+weight = 2
+contentDir = "content/en"
+
+[[languages.en.menus.main]]
+name = "Home"
+pageRef = "/"
+weight = 1
+
+[[languages.en.menus.main]]
+name = "Publications"
+pageRef = "/publications"
+weight = 2
+
+[params]
+site_logo = "images/logo.jpg"
+favicon = "images/favicon.png"
+background_color_class = "bg-dark-gray"
+
+[params.ananke]
+show_recent_posts = false
+custom_css = ["custom.css"]

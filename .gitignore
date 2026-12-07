@@ -25,6 +25,11 @@ web/wp-content/uploads/2026/06/30th-Anniversary-Video-Message-from-BCF-Alumni-La
 # Configuration
 wp-config.php
 
+# Hugo build artifacts
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
 # Example themes
 /wp-content/themes/twenty*/
 
