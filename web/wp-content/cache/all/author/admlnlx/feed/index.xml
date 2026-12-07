@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Fondation Chamoux</title>
+	<atom:link href="https://www.fondationchamoux.com/author/admlnlx/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.fondationchamoux.com</link>
+	<description></description>
+	<lastBuildDate>2026-09-15 20:32:51</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=5.2.31</generator>
+
+<image>
+	<url>https://www.fondationchamoux.com/wp-content/uploads/2018/02/cropped-FC-favi-32x32.png</url>
+	<title>Fondation Chamoux</title>
+	<link>https://www.fondationchamoux.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+</channel>
+</rss>
