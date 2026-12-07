@@ -1,0 +1,10 @@
+{{- $pages := slice .Site.Home -}}
+{{- range .Site.RegularPages -}}
+  {{- $pages = $pages | append . -}}
+{{- end -}}
+[
+{{- range $index, $page := $pages -}}
+  {{- if $index }},{{ end -}}
+  {"title":{{ $page.Title | jsonify }},"url":{{ $page.RelPermalink | jsonify }},"content":{{ $page.Plain | jsonify }}}
+{{- end -}}
+]

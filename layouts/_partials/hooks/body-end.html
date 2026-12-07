@@ -1,0 +1,11 @@
+<dialog class="site-search-dialog" aria-labelledby="site-search-title">
+  <form method="dialog" class="site-search-close-row">
+    <button class="site-search-close" aria-label="{{ T "searchClose" }}">{{ T "searchClose" }}</button>
+  </form>
+  <h2 id="site-search-title">{{ T "searchTitle" }}</h2>
+  <label for="site-search-input">{{ T "searchLabel" }}</label>
+  <input id="site-search-input" type="search" autocomplete="off" placeholder="{{ T "searchPlaceholder" }}" data-result-one="{{ T "searchResult" }}" data-result-many="{{ T "searchResults" }}">
+  <p class="site-search-status" aria-live="polite" data-no-results="{{ T "searchNoResults" }}" data-unavailable="{{ T "searchUnavailable" }}"></p>
+  <ul id="site-search-results" class="site-search-results"></ul>
+</dialog>
+<script defer src="{{ "js/search.js" | relURL }}" data-index="{{ "search.json" | relLangURL }}"></script>
